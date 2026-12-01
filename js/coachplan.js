@@ -12,6 +12,7 @@ const COACH_PLAN = {
     ['Smith Machine Incline Press', 'upperChest', 2, '5-8', 180, 'narrow grip, stop short of lockout'],
     ['Pec Deck', 'midChest', 1, '6-10', 120, ''],
     ['Lat Pulldown', 'lats', 2, '5-8', 180, 'wide grip, elbows down and in'],
+    ['Lat Pulldown Ab Crunch', 'abs', 1, '6-10', 90, 'same station: sit on the seat, crunch the bar or rope down with your abs, hips still'],
     ['Chest-Supported Narrow Row', 'lats', 1, '5-8', 180, 'elbows close'],
     ['Chest-Supported Wide-Grip Row', 'upperback', 1, '5-8', 180, 'elbows flared to 90 degrees, upper back and rear delts'],
     ['Kelso Shrug', 'traps', 1, '6-8', 150, 'on the same row machine, straps'],
