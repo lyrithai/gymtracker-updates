@@ -1,13 +1,13 @@
 // Offline copy of the whole app. FILES is filled in by tools/build_web.py: path -> SHA-256.
 // Files are kept by fingerprint, so an update only downloads what changed, and a file that doesn't match is refused.
-const VERSION = 22;
+const VERSION = 23;
 const FILES = {
 "app.webmanifest": "e9c687b09c8cec9d2503bbb4dc77eb6969a8cdb124c629686a95cc6bd3ded4f1",
 "auth.html": "0e022a6ebad2cc151e50b407142d3018d386b665323b488b9e7ec79af4a733ef",
 "icon-180.png": "4073fb93ec1c6228ff79ba935185594bcbc4b13bfd880c2fa121a51a24abe318",
 "icon-192.png": "e3de9c8e9e8e2adb575420060d43ddcc72bdd1ede5d49afa41a94157eccf28ae",
 "icon-512.png": "d77dc6122c614721a1bb7e84d0b900dc9c7fe6b9773202627e4760900323c934",
-"index.html": "56bdd78ce656adcd0688fa5122cb9ddb4d916e990d09976531fb87efc2a668fc",
+"index.html": "58d8d1e3c954a59176218bb048900f0bdd242eefde40f89da9d094f7dd2b3e95",
 "privacy.html": "d641bc8f70988c3f30e359c0580941eae700a5cfd3330c3992c177521f5c6fe9",
 "css/app.css": "f6f42d62be019cac0effc93df6a6996c79dc34da73567c5cd6f070d8cd3907c1",
 "data/eatout.js": "f06df9250837cc2f5366e2c3a226e6439a71bd44bb4205bcc23a888b88b78f2a",
@@ -16,13 +16,14 @@ const FILES = {
 "data/recipes.js": "96f6e1c7a342ff8489c93508ee73c5263a92f7dbd91e2bf2fb7cd635b2fecbd4",
 "data/snacks.js": "cbcd92dfdc44393072842438ca55bd47899bceeab45d27404a6016699d9c81e7",
 "data/sweets.js": "bac560bc93bc9a4eac9de11a2864d86de5c502f0c8f5bf87ec837609ee68cc67",
-"js/boot.js": "5edc5a1e4cb8408dbd36063a28134c80159eaf9a72f32fb18eddb08e343b394f",
+"js/boot.js": "cb850f53c2aad73b1c1bf64aab47d6da69948aa5f35edfc653dbc0d46e7c1fa5",
 "js/cloud.js": "ac5135f7d6957369b70c282a32fc855005e046d454c8dff17d1cbf39506a28e8",
+"js/coachplan.js": "a6b230a4f0e5f4e8f10aa8da709e0b97c893f9daf7985bf58fc8444bedf85f9b",
 "js/core.js": "4f2a1d61b4be0edd53aadadff0a94418ac1321dc0ea65a50b22c55b5b94a7972",
 "js/food.js": "fe340bd3a0a822c8eaa78e78288b92adf2a81909804b0a57a38dc8af56c6a196",
 "js/foodplus.js": "004880adaa1be2d637de65582e640abd61722a1b88704f903efc05c4ac2c8b43",
 "js/friends.js": "c9f7a380ff42b7b8c25bf9122b5b802db168104fce5da615cee4ac4a28b7f4eb",
-"js/gym.js": "4c617c3eff74e6d390dd4f2da90b36f0fecfeb8842f15307628481c516e0813b",
+"js/gym.js": "a38127654638ec4c21525e2bad8a3ffd79739c0523fead4853eb36ee8070b6b2",
 "js/gymplus.js": "ba11601a5dd7bf898a63c2267ab398143bb8db14742f1ffc0b5495f142cd109f",
 "js/life.js": "140940708a02245d6574d089c431cfa813feccfbe3cea36ec83ff0a902ca06e8",
 "js/lifeplus.js": "d3ac43966fa28c5267db7ebaa966639286d53b7b1a014de6cc5cf931a8ac0078",

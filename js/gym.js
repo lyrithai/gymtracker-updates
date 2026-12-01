@@ -451,7 +451,7 @@ VIEWS['gym/progress'] = {
 /* ---------- routines ---------- */
 VIEWS['gym/routines'] = {render(){
   let h = `<button class="primary big-start" data-act="new-routine">＋ New routine</button>
-    <button class="secondary wide" data-act="onboard" style="margin-bottom:12px">✨ ${S.program ? 'Rebuild my program' : 'Build me a program'}</button>${S.program ? '<button class="secondary wide" data-act="plan-sets" style="margin-bottom:12px">Change sets per movement</button>' : ''}`;
+    <button class="secondary wide" data-act="onboard" style="margin-bottom:12px">✨ ${S.program ? 'Rebuild my program' : 'Build me a program'}</button><button class="secondary wide" data-act="coach-plan" style="margin-bottom:12px">🎥 Coach plan: full body every other day</button>${S.program ? '<button class="secondary wide" data-act="plan-sets" style="margin-bottom:12px">Change sets per movement</button>' : ''}`;
   if (!S.routines.length) h += `<div class="empty">No routines yet.</div>`;
   S.routines.forEach(r => {
     h += `<div class="card"><div class="item"><span class="t">${esc(r.name)}</span><button class="ghost" data-act="edit-routine" data-id="${r.id}">Edit</button></div>
