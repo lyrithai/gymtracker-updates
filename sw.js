@@ -1,13 +1,13 @@
 // Offline copy of the whole app. FILES is filled in by tools/build_web.py: path -> SHA-256.
 // Files are kept by fingerprint, so an update only downloads what changed, and a file that doesn't match is refused.
-const VERSION = 26;
+const VERSION = 27;
 const FILES = {
 "app.webmanifest": "e9c687b09c8cec9d2503bbb4dc77eb6969a8cdb124c629686a95cc6bd3ded4f1",
 "auth.html": "0e022a6ebad2cc151e50b407142d3018d386b665323b488b9e7ec79af4a733ef",
 "icon-180.png": "4073fb93ec1c6228ff79ba935185594bcbc4b13bfd880c2fa121a51a24abe318",
 "icon-192.png": "e3de9c8e9e8e2adb575420060d43ddcc72bdd1ede5d49afa41a94157eccf28ae",
 "icon-512.png": "d77dc6122c614721a1bb7e84d0b900dc9c7fe6b9773202627e4760900323c934",
-"index.html": "9770b76799eb467d6fa796c5b49b96a31e60bfb04f827eca85bf865509e60873",
+"index.html": "f010f019e606423ac152c958a063277fc1c7358d6a2e133027785b6e0711a557",
 "privacy.html": "d641bc8f70988c3f30e359c0580941eae700a5cfd3330c3992c177521f5c6fe9",
 "css/app.css": "f6f42d62be019cac0effc93df6a6996c79dc34da73567c5cd6f070d8cd3907c1",
 "data/eatout.js": "f06df9250837cc2f5366e2c3a226e6439a71bd44bb4205bcc23a888b88b78f2a",
@@ -18,7 +18,7 @@ const FILES = {
 "data/sweets.js": "bac560bc93bc9a4eac9de11a2864d86de5c502f0c8f5bf87ec837609ee68cc67",
 "js/boot.js": "cb850f53c2aad73b1c1bf64aab47d6da69948aa5f35edfc653dbc0d46e7c1fa5",
 "js/cloud.js": "ac5135f7d6957369b70c282a32fc855005e046d454c8dff17d1cbf39506a28e8",
-"js/coachplan.js": "4de378c351fd19f994cc635129182c7e6e8a1f8bcf199287de880d6060d56c39",
+"js/coachplan.js": "3589cd87f4a38f0155a7590a6d93c47b67d29035ac11d652afbdb937733c014c",
 "js/core.js": "4f2a1d61b4be0edd53aadadff0a94418ac1321dc0ea65a50b22c55b5b94a7972",
 "js/food.js": "fe340bd3a0a822c8eaa78e78288b92adf2a81909804b0a57a38dc8af56c6a196",
 "js/foodplus.js": "004880adaa1be2d637de65582e640abd61722a1b88704f903efc05c4ac2c8b43",

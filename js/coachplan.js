@@ -2,7 +2,7 @@
 /* ================= the coach plan: full body every other day =================
    Built 2026-12-01 from every captioned video of TNF, Keenan Malloy, Naz Darwen, Raf and YO_talks
    (notes: RoAutomation/notes/10 Research and sources/Gym coaches). One session, repeated every other day,
-   grouped by station (machine, then cables + pulldown/row, then legs). Set counts are the coaches' (1 hard set,
+   grouped by station (machine, then pulldown/row + cables: back, shoulders, arms, forearms; then legs). Set counts are the coaches' (1 hard set,
    2 where none of them use a second lift), not the app's 2-set rule, so items carry no slot. */
 const COACH_PLAN = {
   name: 'Full Body (coach plan)',
@@ -11,6 +11,9 @@ const COACH_PLAN = {
     // [name, pool, sets, reps, rest s, cue]
     ['Smith Machine Incline Press', 'upperChest', 2, '5-8', 180, 'narrow grip, stop short of lockout'],
     ['Seated Cable Fly', 'midChest', 1, '6-10', 120, ''],
+    ['Lat Pulldown', 'lats', 2, '5-8', 180, 'wide grip, elbows down and in'],
+    ['Chest-Supported Narrow Row', 'lats', 1, '5-8', 180, ''],
+    ['Kelso Shrug', 'traps', 2, '6-8', 150, 'on the same row machine, straps'],
     ['Cable Lateral Raise', 'sideDelt', 2, '6-10', 120, 'cuff at the wrist'],
     ['Cable Front Raise', 'frontDelt', 1, '6-10', 120, 'cuffed, arm from your side to shoulder height'],
     ['Cable Rear Delt Fly', 'rearDelt', 1, '6-10', 90, 'cuffed, across the body'],
@@ -20,11 +23,7 @@ const COACH_PLAN = {
     ['Overhead Cable Tricep Extension', 'triOverhead', 1, '6-10', 120, ''],
     ['Cable Wrist Curl', 'flexors', 1, '8-12', 90, ''],
     ['Cable Reverse Wrist Curl', 'extensors', 1, '8-12', 90, ''],
-    ['Lat Pulldown', 'lats', 2, '5-8', 180, 'wide grip, elbows down and in'],
-    ['Chest-Supported Narrow Row', 'lats', 1, '5-8', 180, ''],
-    ['Kelso Shrug', 'traps', 2, '6-8', 150, 'on the same row machine, straps'],
-    ['Leg Extension', 'quads', 1, '6-10', 120, 'seat belt'],
-    ['Hack Squat', 'quads', 1, '5-8', 210, 'feet low and close'],
+    ['Leg Extension', 'quads', 2, '6-10', 120, 'seat belt'],
     ['Seated Leg Curl', 'hamstrings', 1, '5-8', 150, 'seat belt, lean forward'],
     ['Stiff-Leg Deadlift', 'hamstrings', 1, '5-8', 210, 'Smith, same depth every rep']
   ]
