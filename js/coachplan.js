@@ -14,7 +14,7 @@ const COACH_PLAN = {
     ['Cable Lateral Raise', 'sideDelt', 2, '6-10', 120, 'cuff at the wrist'],
     ['Cable Front Raise', 'frontDelt', 1, '6-10', 120, 'cuffed, arm from your side to shoulder height'],
     ['Cable Rear Delt Fly', 'rearDelt', 1, '6-10', 90, 'cuffed, across the body'],
-    ['Seated Incline Cable Curl', 'biceps', 1, '6-10', 120, 'upper arm behind you'],
+    ['Recline Curl', 'biceps', 1, '6-10', 120, 'lying back, upper arms behind you'],
     ['Cuffed Top-Half Reverse Curl', 'brachio', 1, '6-10', 120, 'palms down, top half only'],
     ['Tricep Pushdown', 'triNormal', 1, '6-10', 120, ''],
     ['Overhead Cable Tricep Extension', 'triOverhead', 1, '6-10', 120, ''],
